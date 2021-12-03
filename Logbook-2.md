@@ -52,10 +52,16 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Use test data where the first five student names are people you know.
 
-Screenshot your code and working UI where appropriate
+https://github.com/BNU-550/asp-razor-contoso-BrandonLimKee/tree/master
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/SetupRazorContoso2.PNG)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Configure_Model_Razor_Contoso2.PNG)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Added_Models_Razor_Contoso2.PNG)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Scafold_Razor_Contoso2.PNG)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Seed_Database_Razor_Contoso2.PNG)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Initialised_database_Razor_Contoso2.PNG)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/First5_Razor2.PNG)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/First5razor2.PNG)
 
 ## Task 4 MVC Contoso (10 marks)
 
