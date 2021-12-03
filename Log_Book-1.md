@@ -37,4 +37,8 @@ The purpose of a database in a web application is to hold data that the websites
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
 
-[INSERT ANSWER HERE]
+ASP.Net Web Forms is a framework that has become less and less used due to it not being as agile and lightweight. The framework was created to simulate a drag and drop experience. In addition, the framework has not been updated in a while. Furthermore, it's quite limited in terms of usability due to it only working on Windows.
+
+Razor pages were launched in 2016 and were a lighter-weight framework that was not confined to being used only on Windows. Meaning it had more availably as it could be used on other platforms. Unlike the Web Forms it is much easier to adapt to extensibility. where web forms weren't able to easily swap the HTML generation system with anything else. The Razor templating syntax is very easy to use as you don't have to have much knowledge of MVC.
+
+I would say Razor pages are much better to be used in the modern-day as Webforms is now more a legacy and the benefits of razor pages over the web forms are: it's available on more operating systems. It's easier to understand than webforms and it is not as retricitvie.
