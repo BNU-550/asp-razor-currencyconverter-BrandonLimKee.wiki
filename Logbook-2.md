@@ -84,10 +84,22 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Use test data where the first five student names are people you know.
 
-Screenshot your code and working UI where appropriate
+https://github.com/BNU-550/asp-mvc-contoso-BrandonLimKee/tree/master
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+setup
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/MVC%20Contoso/Startup1.PNG)
+Configure model
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/MVC%20Contoso/Configure_Model.PNG)
+Added Models
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/MVC%20Contoso/Add_models.PNG)
+Scafold pages
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/MVC%20Contoso/Scafold_Models.PNG)
+Seed data
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/MVC%20Contoso/Seed_database.PNG)
+Initial data
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/MVC%20Contoso/Initial_database.PNG)
+Names
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/MVC%20Contoso/First%205%20names.PNG)
 
 ## Question 5 (1 mark)
 
