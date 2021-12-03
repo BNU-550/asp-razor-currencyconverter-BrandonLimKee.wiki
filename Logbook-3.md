@@ -45,7 +45,7 @@ https://github.com/BNU-550/asp-razor-contoso-BrandonLimKee/blob/master/Pages/Stu
 
 
 -	Paging the student results
-![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Logbook%203/Search.PNG)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Logbook%203/Page.PNG)
 
 
 -	Student statistics page
