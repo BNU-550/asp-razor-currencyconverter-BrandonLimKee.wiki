@@ -57,4 +57,6 @@ b) The business logic should be kept in a model as it will be drawn from the mod
 
 c) c# can be used in the views to write scripts if you are using HTML to create the UI
 
-d) The MVVM uses a view model instead of a controller. 
+d) The MVVM separates the logic from the UI, the UI is in the view and the logic is in the model. The view model is there to operate the model and events in the view.
+
+Reference: https://www.guru99.com/mvc-vs-mvvm.html
