@@ -41,4 +41,9 @@ ASP.Net Web Forms is a framework that has become less and less used due to it no
 
 Razor pages were launched in 2016 and were a lighter-weight framework that was not confined to being used only on Windows. Meaning it had more availably as it could be used on other platforms. Unlike the Web Forms it is much easier to adapt to extensibility. where web forms weren't able to easily swap the HTML generation system with anything else. The Razor templating syntax is very easy to use as you don't have to have much knowledge of MVC.
 
-I would say Razor pages are much better to be used in the modern-day as Webforms is now more a legacy and the benefits of razor pages over the web forms are: it's available on more operating systems. It's easier to understand than webforms and it is not as retricitvie.
+I would say Razor pages are much better to be used in the modern-day as Webforms is now more a legacy and the benefits of razor pages over the web forms are: it's available on more operating systems. It's easier to understand than webforms and it is not as retricitvie, its much more flexible. In my opinion its quite clear that razor pages are a better choice.
+
+References: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms
+            https://blog.inedo.com/dotnet/net5-web-forms
+
+
