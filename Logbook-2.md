@@ -14,10 +14,10 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded the model 
 4. Added your 3 favourite movies
 
-Screenshot your code and working UI where appropriate
+https://github.com/BNU-550/asp-razor-movies-BrandonLimKee/tree/master
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/3RazorMovies2.PNG)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Razor_Model_Scafold2.PNG)
 
  
 ## Task 2 MVC Movies (8 Marks)
@@ -33,10 +33,10 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded a model
 4. Added your three favourite movies
 
-Screenshot your code and working UI where appropriate
+https://github.com/BNU-550/asp-mvc-movies-BrandonLimKee/tree/master
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/3MvcMovies2.PNG)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/MVC_Model_Scafold2.PNG)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
