@@ -3,7 +3,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-Scaffolding is a framework that allows us to quickly carry out operations with data models. Such as with the Contoso app creating are student pages all at once.
+Scaffolding is a framework that allows us to quickly carry out operations with data models. Such as with the Contoso app creating are student pages all at once. This allows us to save a lot of time as the scaffolding means we don't have to create the pages ourselves.
 
 ## Task 2 (8 marks) – Showing Related Data
 
