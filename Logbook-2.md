@@ -54,12 +54,19 @@ Use test data where the first five student names are people you know.
 
 https://github.com/BNU-550/asp-razor-contoso-BrandonLimKee/tree/master
 
+setup
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/SetupRazorContoso2.PNG)
+Configure model
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Configure_Model_Razor_Contoso2.PNG)
+Added Models
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Added_Models_Razor_Contoso2.PNG)
+Scafold pages
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Scafold_Razor_Contoso2.PNG)
+Seed data
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Seed_Database_Razor_Contoso2.PNG)
+Initial data
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Initialised_database_Razor_Contoso2.PNG)
+Names
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/First5_Razor2.PNG)
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/First5razor2.PNG)
 
