@@ -13,7 +13,8 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-https://github.com/BNU-550/asp-mvc-contoso-BrandonLimKee/blob/master/Views/Students/Details.cshtml |
+https://github.com/BNU-550/asp-mvc-contoso-BrandonLimKee/blob/master/Views/Students/Details.cshtml
+
 https://github.com/BNU-550/asp-razor-contoso-BrandonLimKee/blob/master/Pages/Students/Details.cshtml.cs
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Logbook%203/MVCdetails.PNG)
