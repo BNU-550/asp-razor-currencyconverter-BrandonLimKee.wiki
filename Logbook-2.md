@@ -116,10 +116,12 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+1) Database first is when if you already have a database EF can build you a data model.
+2) Model first is when if you don't have a database already the graphical EF can create a model and from that generate DDL statements to help build a database.
+3) Code first allows for you to write your own classes and properties regardless if you have a database already or not.
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+
