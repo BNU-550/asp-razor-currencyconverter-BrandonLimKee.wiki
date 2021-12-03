@@ -24,6 +24,10 @@ https://github.com/BNU-550/asp-razor-contoso-BrandonLimKee/blob/master/Pages/Stu
 
 Explain what over posting is and how to protect against it.
 
+Overposting is a type of web-site attack that involves changing values on a server that leads to negative results. One way to protect against this is using a bind attribute which means if sometimes to change values they won't be bound
+
+Reference - https://andrewlock.net/preventing-mass-assignment-or-over-posting-in-asp-net-core/
+
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
