@@ -15,6 +15,9 @@ https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/master
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/NameRequired1.PNG)
 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Need%40.PNG)
+@ is missing
+
 
 ## Task 2 (4 marks)
 
