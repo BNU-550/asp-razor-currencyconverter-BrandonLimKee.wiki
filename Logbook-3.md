@@ -27,7 +27,8 @@ Explain what over posting is and how to protect against it.
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
 
-Provide evidence for the following in the form of screenshots:
+https://github.com/BNU-550/asp-razor-contoso-BrandonLimKee/blob/master/Pages/About.cshtml
+https://github.com/BNU-550/asp-razor-contoso-BrandonLimKee/blob/master/Pages/Students/Index.cshtml
 
 -	Sorting students
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Logbook%203/Sort.PNG)
