@@ -45,6 +45,7 @@ Razor pages were launched in 2016 and were a lighter-weight framework that was n
 I would say Razor pages are much better to be used in the modern-day as Webforms is now more a legacy and the benefits of razor pages over the web forms are: it's available on more operating systems. It's easier to understand than webforms and it is not as retricitvie, its much more flexible. In my opinion its quite clear that razor pages are a better choice.
 
 References: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms
+
             https://blog.inedo.com/dotnet/net5-web-forms
 
 
