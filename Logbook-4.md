@@ -55,4 +55,6 @@ a) The model is used for all the logic, the view is used for the UI and the cont
 
 b) The business logic should be kept in a model as it will be drawn from the model to help create the database.
 
-c) c# can be used in the views to write scripts if you are using HTML to create the ui
+c) c# can be used in the views to write scripts if you are using HTML to create the UI
+
+d) The MVVM uses a view model instead of a controller. 
