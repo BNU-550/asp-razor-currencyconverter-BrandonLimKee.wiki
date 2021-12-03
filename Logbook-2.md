@@ -124,6 +124,6 @@ Research the following concepts and explain in your own words what they are and 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-We create then model and then scaffold the data to make are pages.
+We create the model and then scaffold the data to make are pages.
 
 
