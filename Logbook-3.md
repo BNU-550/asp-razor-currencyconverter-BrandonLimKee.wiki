@@ -30,8 +30,18 @@ Complete all the steps outlined on the ASP.NET Contoso tutorial third step here:
 Provide evidence for the following in the form of screenshots:
 
 -	Sorting students
--	Searching or filtering students
--	Paging the student results
--	Student statistics page
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Logbook%203/Sort.PNG)
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+
+-	Searching or filtering students
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Logbook%203/Search.PNG)
+
+
+-	Paging the student results
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Logbook%203/Search.PNG)
+
+
+-	Student statistics page
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Logbook%203/Statistics.PNG)
+
+
