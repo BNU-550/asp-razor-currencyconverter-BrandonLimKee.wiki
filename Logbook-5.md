@@ -46,6 +46,6 @@ Complex data model:
 
 
 
--       Many to many relationship
+-	      Many to many relationships
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrandonLimKee/blob/main/Photos/Logbook%205/ManyToMany5.PNG)
 
